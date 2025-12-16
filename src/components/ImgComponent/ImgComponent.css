@@ -1,0 +1,65 @@
+.ImgComponent{
+    display: flex;
+    align-items: center;
+    margin-block: 10px;
+}
+
+.ImgComponent__Img{
+    width: clamp(100px, 30vw, 200px);
+    height: clamp(100px, 30vw, 200px);
+    background-color: var(--main-color);
+    
+    border-radius: 25px;
+    border: 1px solid var(--main-color);
+
+    box-sizing: border-box;
+    margin-right: clamp(10px, 3vw, 15px);
+
+    object-fit: cover;
+
+    
+}
+
+.ImgComponent__IconBoxIcon{
+    width: clamp(4px, 5vw, 35px);
+    height: clamp(4px, 5vw, 35px);
+    margin-inline: 1%;
+   
+    border-radius: 5px;
+
+    margin-block: clamp(5px, 3vw, 15px);
+}
+
+.ImgComponent__WordsBox{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    text-align: start;
+
+    box-sizing: border-box;
+
+    padding-block: 50px;
+
+    height: 200px;
+    width: clamp(100px, 40vw, 400px);
+    
+    
+}
+
+.ImgComponent__WordsBoxTitle{
+    color: var(--main-color);
+    font-size: clamp(3px, 3vw, 35px);
+    margin-block: clamp(5px, 3vw, 10px);
+    font-family: "Doto", sans-serif;
+    font-weight: 400;
+
+    text-shadow: 9px 4px 10px var(--main-color);
+}
+
+.ImgComponent__WordsBoxWords{
+    font-size: clamp(3px, 3vw, 25px);
+    font-family: "Doto", sans-serif;
+    font-weight: 100;
+    text-shadow: 9px 4px 10px var(--text-color);
+}

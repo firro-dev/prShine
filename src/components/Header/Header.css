@@ -1,0 +1,55 @@
+.HeaderArea{
+    width: 80%;
+    display: flex;
+    padding-inline: clamp(2px, 5vw, 50px);
+    padding-block: 50px;
+    box-sizing: border-box;
+    justify-content: space-between;
+    margin-inline: 10%;
+    border-bottom: 2px solid rgb(51, 51, 51);
+}
+
+.HdBlock{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.HeaderArea-Title{
+}
+
+.HeaderArea-Url__wordsBox{
+    display: flex;
+    width: auto;
+    font-size: clamp(8px, 3vw, 20px);
+}
+
+.HeaderArea-Url__word{
+    margin-inline: 5px;
+    font-family: "Doto", sans-serif;
+    font-weight: 900;
+    white-space: wrap;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.HeaderArea-Url__word:hover{
+  color: var(--main-color);
+}
+
+.HeaderArea-Title__TitleIcon{
+    width: clamp(4px, 5vw, 45px);
+    height: clamp(4px, 5vw, 45px);
+}
+
+.HeaderArea-Title__TitleWord{
+  
+    border-radius: 20px;
+
+    white-space: nowrap;
+    
+    font-size: clamp(13px, 5vw, 45px);
+    font-weight: 600;
+    color: var(--main-color);
+
+}

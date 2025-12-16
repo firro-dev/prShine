@@ -1,0 +1,34 @@
+:root {
+  --button-size: 40px;
+  --main-color: #ec83de;
+  --bg-color: #000000 ;
+  --text-color: #ffffff  ;
+}
+
+html,body{
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+
+}
+
+a,h1,p,button{
+  margin: 0;
+  padding: 0;
+  color: var(--text-color);
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 200;
+
+}
+img{
+  border: none;
+}
+
+.ImgComponentDiv{
+  border-bottom: 2px solid rgb(51, 51, 51);
+  width: 80%;
+  box-sizing: border-box;
+  margin-inline: 10%;
+  padding-bottom: 100px;
+}

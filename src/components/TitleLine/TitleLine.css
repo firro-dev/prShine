@@ -1,0 +1,11 @@
+.TitleLine{
+    width: 100%;
+    text-align: center;
+    margin-block: 50px;
+}
+
+.TitleLine__text{
+    font-size: CLAMP(25px,5vw,65px);
+    text-shadow: 9px 8px 190px var(--text-color);
+    font-weight: 100;
+}
